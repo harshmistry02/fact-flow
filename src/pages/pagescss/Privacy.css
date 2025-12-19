@@ -1,0 +1,181 @@
+/* Page Base */
+.privacy-page {
+  font-family: "Inter", sans-serif;
+  background: #f8fafc;
+  color: #333;
+  text-align: left; /* everything left aligned */
+}
+
+/* Header */
+.privacy-header {
+  background: linear-gradient(135deg, #bce0f8, #cddef5);
+  text-align: left; /* changed to left */
+  padding: 80px 20px;
+  color: white;
+}
+
+.privacy-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: left; /* force left */
+ color: #081620;
+}
+
+.privacy-subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  max-width: 700px;
+  margin: 10px 0 0;
+  text-align: left; /* force left */
+  color: #081620;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.breadcrumb ol {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+
+.breadcrumb a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.breadcrumb .separator {
+  color: #888;
+}
+
+/* Content Container */
+.policy-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: left;
+}
+
+/* Policy Card */
+.policy-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+/* Sections */
+.section-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.section-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.section-number {
+  background: #e6f0ff;
+  color: #007bff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 12px 18px;
+  border-radius: 8px;
+}
+
+.section-content p {
+  margin-bottom: 12px;
+  color: #555;
+  text-align: left;
+}
+
+.section-content ul {
+  margin-left: 20px;
+  list-style: none; /* no dots */
+  padding: 0;
+  color: #444;
+  text-align: left;
+}
+
+.section-content li {
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 18px;
+}
+
+/* custom bullet dash */
+.section-content li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  color: #007bff;
+  font-weight: bold;
+}
+
+/* Highlight Box */
+.highlight-box {
+  background: #f0f7ff;
+  border-left: 5px solid #007bff;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+/* Disclaimer */
+.disclaimer-box {
+  background: linear-gradient(135deg, #eff6ff, #e0f2fe);
+  border: 1px solid #c7d2fe;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 40px;
+  text-align: left; /* changed */
+}
+
+.disclaimer-box h3 {
+  color: #1e40af;
+  text-align: left;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.disclaimer-box p {
+  color: #333;
+  font-weight: 500;
+  text-align: left;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .privacy-title {
+    font-size: 1.8rem;
+  }
+
+  .privacy-subtitle {
+    font-size: 1rem;
+  }
+
+  .section-card {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,197 @@
+/* ===== General Page Layout ===== */
+.terms-page {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.7;
+  background: #f9fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Full-Screen Header ===== */
+.terms-header {
+  background: linear-gradient(135deg, #bce0f8, #cddef5);
+  color: #081620;
+  text-align: center;
+  padding: 100px 20px;
+  width: 100%;
+}
+
+.terms-header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.terms-header p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+/* ===== Breadcrumb ===== */
+.breadcrumb {
+  font-size: 1rem;
+  margin: 20px auto;
+  max-width: 1200px;
+  padding: 10px 20px;
+  text-align: center;
+  color: #666;
+}
+
+.breadcrumb a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.breadcrumb span {
+  margin: 0 8px;
+  color: #aaa;
+}
+
+/* ===== Content Wrapper (Centered) ===== */
+.terms-container {
+  flex: 1;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 30px;
+  text-align: center; /* Center align text */
+}
+
+/* ===== Intro Section ===== */
+.intro {
+  margin-bottom: 40px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.intro .last-updated {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.intro p {
+  font-size: 1.05rem;
+  color: #444;
+}
+
+/* ===== Section Cards ===== */
+.section-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 35px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.section-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 18px;
+  gap: 10px;
+}
+
+.section-header i {
+  font-size: 1.8rem;
+  background: #6da7fd;
+  color: #007bff;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.section-header h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #222;
+}
+
+/* ===== General Points List ===== */
+.general-points {
+  text-align: left; /* Keep list aligned left for readability */
+  margin: 0 auto;
+  max-width: 800px;
+  list-style: disc;
+  padding-left: 20px;
+  color: #555;
+}
+
+.general-points li {
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+/* ===== Disclaimer / Agreement Box ===== */
+.disclaimer-box {
+  background: #f0f7ff;
+  border-left: 6px solid #007bff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.agreement-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.agreement-header i {
+  color: #007bff;
+  font-size: 1.5rem;
+}
+
+.agreement-header h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.disclaimer-box p {
+  font-size: 1.05rem;
+  color: #444;
+  font-weight: 500;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .terms-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .terms-container {
+    padding: 20px;
+  }
+
+  .section-card {
+    padding: 20px;
+  }
+
+  .section-header h3 {
+    font-size: 1.2rem;
+  }
+
+  .general-points {
+    padding-left: 18px;
+  }
+
+  .general-points li {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,369 @@
+/* pricing.css */
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+/* =======================
+   Keyframe Animations
+======================= */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Pricing Section */
+.pricing-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 20px;
+  position: relative;
+  overflow: hidden;
+  animation: fadeInUp 0.3s ease forwards;
+}
+
+/* Pricing Wrapper (Left and Right Sides) */
+.pricing-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 4rem;
+  opacity: 0;
+  animation: fadeIn 0.3s ease forwards 0.1s;
+}
+
+.pricing-left {
+  flex: 1;
+  max-width: 600px;
+}
+
+.pricing-left h2 {
+  font-size: 2.5rem;
+  color: #1a1a3d;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  opacity: 0;
+  animation: fadeInUp 0.3s ease forwards 0.15s;
+}
+
+.pricing-left p {
+  font-size: 1.1rem;
+  color: #5a5a7d;
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeInUp 0.3s ease forwards 0.2s;
+}
+
+.pricing-left p b {
+  color: #1a1a3d;
+  font-weight: 600;
+}
+
+/* Billing Toggle */
+.billing-toggle {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeInUp 0.3s ease forwards 0.25s;
+}
+
+.billing-toggle button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  background-color: #e9ecef;
+  color: #5a5a7d;
+  transition: all 0.15s ease;
+}
+
+.billing-toggle button.active {
+  background-color: #4a3aff;
+  color: #fff;
+}
+
+.billing-toggle .save {
+  background-color: #34c759;
+  color: #fff;
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  margin-left: 0.5rem;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+@media (max-width: 480px) {
+  .billing-toggle {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .billing-toggle button,
+  .billing-toggle .save {
+    margin: 0.2rem 0;
+    width: auto;
+    text-align: center;
+  }
+}
+
+
+/* Pricing Button */
+.btn-center {
+  text-align: center;
+  opacity: 0;
+  animation: fadeInUp 0.3s ease forwards 0.3s;
+}
+
+.pricing-btn {
+  padding: 0.75rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #062947, #2575fc);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pricing-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(74, 58, 255, 0.3);
+}
+
+/* Pricing Right (Illustration) */
+.pricing-right {
+  flex: 1;
+  max-width: 500px;
+  display: flex;
+  justify-content: center;
+  opacity: 0;
+  animation: fadeInUp 0.3s ease forwards 0.35s;
+}
+
+.pricing-right img {
+  max-width: 100%;
+  height: auto;
+  transition: transform 0.2s ease;
+}
+
+.pricing-right img:hover {
+  transform: scale(1.05);
+}
+
+
+/* Pricing Cards */
+.pricing-card-container {
+  text-align: center;
+}
+
+.pricing-title {
+  font-size: 2rem;
+  color: #1a1a3d;
+  margin-bottom: 2rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card.popular {
+  border: 2px solid #4a3aff;
+  transform: scale(1.05);
+}
+
+.card.popular::after {
+  content: "Most Popular";
+  position: absolute;
+  top: 10px;
+  right: -40px;
+  background-color: #4a3aff;
+  color: #fff;
+  padding: 5px 40px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transform: rotate(45deg);
+}
+
+.card h4 {
+  font-size: 1.5rem;
+  color: #1a1a3d;
+  margin-bottom: 1rem;
+}
+
+.card .description {
+  font-size: 1rem;
+  color: #5a5a7d;
+  margin-bottom: 1.5rem;
+}
+
+.card .price {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1a1a3d;
+  margin-bottom: 1.5rem;
+}
+
+.card .price span {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #5a5a7d;
+}
+
+.card .features {
+  list-style: none;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.card .features li {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 0.75rem;
+}
+
+.card .signup-btn {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #062947, #2575fc);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card .signup-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(74, 58, 255, 0.3);
+}
+
+/* Background Circles (Decorative Elements) */
+.bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(74, 58, 255, 0.2), transparent);
+  z-index: -1;
+}
+
+.circle1 {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  left: -100px;
+  opacity: 0.4;
+}
+
+.circle2 {
+  width: 200px;
+  height: 200px;
+  bottom: -50px;
+  right: -50px;
+  opacity: 0.3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .pricing-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .pricing-left {
+    max-width: 100%;
+  }
+
+  .pricing-left h2 {
+    font-size: 2rem;
+  }
+
+  .pricing-right {
+    max-width: 300px;
+  }
+
+  .billing-toggle {
+    justify-content: center;
+  }
+
+  .btn-center {
+    margin-top: 1rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card.popular {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .pricing-section {
+    padding: 2rem 1rem;
+  }
+
+  .pricing-left h2 {
+    font-size: 1.8rem;
+  }
+
+  .pricing-left p {
+    font-size: 1rem;
+  }
+
+  .pricing-btn {
+    padding: 0.5rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  .card .price {
+    font-size: 1.8rem;
+  }
+
+  .card h4 {
+    font-size: 1.3rem;
+  }
+}

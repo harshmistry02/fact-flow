@@ -1,0 +1,65 @@
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(100deg, #062947, #42a5f5);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 10px;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  z-index: 1000;
+  flex-wrap: wrap; /* allows wrapping for small screens */
+}
+
+.bottom-left span {
+  margin-right: 15px;
+  white-space: nowrap; /* prevent email/phone from breaking oddly */
+}
+
+.bottom-center {
+  flex: 1;
+  text-align: center;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.bottom-right .schedule-btn {
+  background-color: #ffffff;
+  color: #1e90ff;
+  padding: 1px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+}
+
+.bottom-right .schedule-btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* ✅ Hide center and right on mobile & tablet */
+@media (max-width: 1024px) {
+  .bottom-center,
+  .bottom-right {
+    display: none;
+  }
+
+  .bottom-bar {
+    justify-content: center; /* center align only bottom-left */
+    text-align: center;
+    padding: 1px 10px;
+  }
+
+  .bottom-left {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,78 @@
+.top-message-bar {
+  width: 100%;
+  background: linear-gradient(100deg, #062947, #42a5f5);
+  color: #fff;
+  padding: 1.1px 20px;
+  text-align: center;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  transition: opacity 0.3s ease, padding 0.3s ease;
+}
+
+.top-message-bar .cta-button {
+  background-color: #fff;
+  color: #4578f5;
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-decoration: none;
+  margin-left: 12px;
+  font-weight: bold;
+}
+
+.top-message-bar .close-btn {
+  position: absolute;
+  right: 20px;
+  top: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 0px;
+}
+
+/* Tablet & Mobile */
+@media (max-width: 768px) {
+  .top-message-bar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .top-message-bar .cta-button {
+    margin-left: 0;
+    padding: 5px 10px;
+    font-size: 13px;
+  }
+
+  .top-message-bar .close-btn {
+    right: 10px;
+    top: 10px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .top-message-bar {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .top-message-bar .cta-button {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+  .top-message-bar .close-btn {
+    font-size: 16px;
+  }
+}
